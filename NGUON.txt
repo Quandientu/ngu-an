@@ -1,0 +1,17 @@
+NGUON TIENG, NHAC, CHU, HINH (Ngu An)
+
+NHAC (CC0, opengameart.org)
+- Fantasy Orchestral Theme, Mirror Lake (Joth); The Field Of Dreams (pauliuw)
+- Town Theme RPG, Victory Theme for RPG, Battle Theme A (cynicmusic, cynicmusic.com, pixelsphere.org)
+- Adventure Time (Scribe); Osare, Unrest Theme (HaelDB); Determination - Anime Style Music, JRPG Epic Rock Battle Theme #1 (HydroGene); Boss Battle #6 Metal, Boss Battle #9 [Metal] (nene)
+- Desert Calmness and Fighting (orchestral 141); Cold Silence; Determined Pursuit (Emma_MA); Epic Boss Battle (Juhani Junkala)
+TIENG (CC0)
+- Impact Sounds, RPG Audio (Kenney, kenney.nl); 100 CC0 metal and wood SFX; 80 CC0 creature SFX; Forest Ambience; Wind Whoosh Loop
+- Freesound CC0: 342932, 553863, 618108, 447540, 522120
+- Giong nguoi: Voice clip pack Male Adventurer RPG (wolfwoot), opengameart.org/content/voice-clip-pack-male-adventurer-rpg
+- Giong quai: Male grunt/yelling sounds (HaelDB), opengameart.org/content/male-gruntyelling-sounds, da ha giong
+CHU: Be Vietnam Pro, Lora (Google Fonts, SIL OFL)
+MA NGUON: three.js r187 (MIT)
+DONG TAC NGUOI: Mixamo (Adobe), Quaternius Universal Animation Library 1, 2 (CC0)
+TRANH, NHAN VAT, NHA: ve bang FLUX.2 klein tren may, dung 3D bang Hunyuan3D (Tencent), sua bang Blender.
+Hunyuan3D: khong ap dung cho EU, Anh, Han Quoc; duoi 1 trieu nguoi dung/thang. Kem LICENSE va NOTICE trong giay-phep. Doc lai truoc khi ban.
